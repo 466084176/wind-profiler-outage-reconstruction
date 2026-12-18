@@ -1,0 +1,7 @@
+numpy>=1.19
+pandas>=1.1
+scikit-learn>=1.0
+matplotlib>=3.3
+requests>=2.20
+lxml>=4.6
+# GRU/Transformer 基线（exp_deep_baseline.py）需要：torch>=1.12
